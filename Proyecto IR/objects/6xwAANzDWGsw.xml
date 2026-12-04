@@ -4,5 +4,12 @@
     <stringProperty name=":Proteus-name" category="general"><![CDATA[Descripción de los diagramas de secuencia del sistema]]></stringProperty>
     <markdownProperty name="comments" category="general"><![CDATA[]]></markdownProperty>
   </properties>
-  <children/>
+  <children>
+    <child id="3aHQGewpHXAb"/>
+    <child id="RnsAPtvZxnKh"/>
+    <child id="Wu4dYk89nsVY"/>
+    <child id="HhGEkKVhX2ad"/>
+    <child id="A22LGf8d8McK"/>
+    <child id="vCE6fa6RoAhv"/>
+  </children>
 </object>
