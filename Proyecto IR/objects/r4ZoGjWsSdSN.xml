@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="r4ZoGjWsSdSN" classes="parameter" acceptedChildren=":Proteus-none" acceptedParents="system-operation">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[parámetro]]></stringProperty>
+    <stringProperty name="type" category="general"><![CDATA[]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[- criterio (Tipo: string): Cadena de texto con el parciales o completos del DNI, nombre o apellidos propietario a localizar.]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

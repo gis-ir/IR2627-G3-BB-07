@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="JhzDBGkLRE9U" classes="parameter" acceptedChildren=":Proteus-none" acceptedParents="system-operation">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[parámetros]]></stringProperty>
+    <stringProperty name="type" category="general"><![CDATA[]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[- codigoCuota (Tipo: string): Código identificador único del modelo de activo a facturar. 
+
+- mes (Tipo: integer): Número del mes (1 a 12) al que corresponde el devengo de los cargos.
+
+
+- año (Tipo: integer): Ejercicio anual al que corresponde el devengo de los cargos.]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>
