@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="kHZL8chhSzF4" classes="parameter" acceptedChildren=":Proteus-none" acceptedParents="system-operation">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[parámetros]]></stringProperty>
+    <stringProperty name="type" category="general"><![CDATA[]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[- codigoParcela (Tipo: string): Código identificador de la parcela anónima que se va a regularizar.
+
+- dniNuevoPropietario (Tipo: string): DNI/NIF/CIF del propietario real al que se adjudica la parcela.
+
+- fechaAlta (Tipo: date): Fecha a partir de la cual queda registrada la titularidad regular del vecino.]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

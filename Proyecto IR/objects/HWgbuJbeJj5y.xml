@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="HWgbuJbeJj5y" classes="parameter" acceptedChildren=":Proteus-none" acceptedParents="system-operation">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[parámetro]]></stringProperty>
+    <stringProperty name="type" category="general"><![CDATA[]]></stringProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[- dni (Tipo: string): Documento nacional de identidad o NIF/CIF único del propietario a consultar.]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>
