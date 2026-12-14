@@ -4,5 +4,26 @@
     <stringProperty name=":Proteus-name" category="general"><![CDATA[Glosario de acrónimos y abreviaturas]]></stringProperty>
     <markdownProperty name="comments" category="general"><![CDATA[]]></markdownProperty>
   </properties>
-  <children/>
+  <children>
+    <child id="t5QQpWFwciV4"/>
+    <child id="s48DzZk6Y6Ne"/>
+    <child id="KAErgQybGfU2"/>
+    <child id="mY3e7iM3mSHZ"/>
+    <child id="BX2FCTgpuUSd"/>
+    <child id="hq4pTVPPsHP6"/>
+    <child id="5SBbkXwKQUZ3"/>
+    <child id="sY9RLErcVPDv"/>
+    <child id="xXr7mpwaiw9j"/>
+    <child id="kTUo9oikgXie"/>
+    <child id="iUafMgFSzek3"/>
+    <child id="WsNkFqXPYbNf"/>
+    <child id="nsjG2vC5Lra6"/>
+    <child id="2CYzh67a7xAc"/>
+    <child id="vFXpcX77UFWk"/>
+    <child id="LQCUsxr9NLTk"/>
+    <child id="VjPdavpe99w6"/>
+    <child id="WEtucEyZStfZ"/>
+    <child id="VhoG3zaFyGkH"/>
+    <child id="KcVSfVGpiShm"/>
+  </children>
 </object>
