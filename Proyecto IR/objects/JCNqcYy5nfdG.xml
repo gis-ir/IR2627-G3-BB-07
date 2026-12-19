@@ -17,6 +17,7 @@
     </classListProperty>
     <classListProperty name="col-classes" category="detail">
       <class>entity-class</class>
+      <class>association</class>
     </classListProperty>
     <traceTypeListProperty name="trace-types" category="detail">
       <type>:Proteus-dependency</type>
