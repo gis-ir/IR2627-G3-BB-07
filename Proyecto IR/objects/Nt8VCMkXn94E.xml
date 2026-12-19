@@ -8,17 +8,17 @@
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
     <markdownProperty name="text" category="detail"><![CDATA[En conformidad con las restricciones e integraciones definidas en el catálogo ERS (Sección 6.6):
 
-- Servicio de Envío SMTP de Correo Electrónico (RQG-003):  Interfaz asíncrona para notificaciones masivas o avisos individuales de morosidad mediante protocolo seguro (TLS/SMTP).
+- Servicio de Envío SMTP de Correo Electrónico (RQF-012):  Interfaz asíncrona para notificaciones masivas o avisos individuales de morosidad mediante protocolo seguro (TLS/SMTP).
 
 
-- Módulo de Generación de Remesas Bancarias SEPA XML ISO 20022 (RQG-002):
+- Módulo de Generación de Remesas Bancarias SEPA XML ISO 20022 (RQF-011):
  Exportación mensual de ficheros bancarios normalizados para el cobro por domiciliación.
 
 
-- Módulo de Importación de Extractos Norma 43 SEPA / CSV (RQG-001): Lector multiformato para la conciliación e imputación masiva de cobros por transferencia.
+- Módulo de Importación de Extractos Norma 43 SEPA / CSV (RQF-010): Lector multiformato para la conciliación e imputación masiva de cobros por transferencia.
 
 
-- Motor de Generación e Impresión de Documentos PDF/Excel (RQG-004): Generador de informes, padrones de parcelas, extractos e histórico de cobros.]]></markdownProperty>
+- Motor de Generación e Impresión de Documentos PDF/Excel (RQF-013): Generador de informes, padrones de parcelas, extractos e histórico de cobros.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
