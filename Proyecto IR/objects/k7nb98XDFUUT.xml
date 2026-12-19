@@ -14,7 +14,15 @@
     <booleanProperty name="is-abstract" category="detail" tooltip="is-abstract">false</booleanProperty>
     <traceProperty name="superclass" category="detail" acceptedTargets="entity-class" traceType=":Proteus-dependency" maxTargetsNumber="1"/>
     <markdownProperty name="description" category="detail"><![CDATA[Representa cada terreno rústico que conforma la urbanización]]></markdownProperty>
-    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency"/>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
+      <trace target="FViD6dezPtTg" traceType=":Proteus-dependency"/>
+      <trace target="wV92y5EryTXr" traceType=":Proteus-dependency"/>
+      <trace target="EJD4evyzhWdR" traceType=":Proteus-dependency"/>
+      <trace target="2WnaKZLFYZV7" traceType=":Proteus-dependency"/>
+      <trace target="sPirhK29ssn2" traceType=":Proteus-dependency"/>
+      <trace target="YZkJDT3L8ZKi" traceType=":Proteus-dependency"/>
+      <trace target="jtuPM5fzUvmB" traceType=":Proteus-dependency"/>
+    </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children>

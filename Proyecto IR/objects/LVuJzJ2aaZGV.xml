@@ -24,7 +24,12 @@ Debe existir la Parcela (codigoParcela) con una Titularidad vigente asociada al 
 
 Se finaliza la Titularidad anónima en fechaAlta, se crea una nueva Titularidad vigente a favor de dniNuevoPropietario con porcentajePropiedad = 100.00%, se reasignan todos los objetos Cargo pendientes de la parcela desde el perfil anónimo al nuevo propietario y se devuelve un ResumenRegularizacionDTO con el importe total de deuda volcada.
 ]]></markdownProperty>
-    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency"/>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
+      <trace target="LDcYBPLpcTKV" traceType=":Proteus-dependency"/>
+      <trace target="wV92y5EryTXr" traceType=":Proteus-dependency"/>
+      <trace target="EJD4evyzhWdR" traceType=":Proteus-dependency"/>
+      <trace target="jtuPM5fzUvmB" traceType=":Proteus-dependency"/>
+    </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children>

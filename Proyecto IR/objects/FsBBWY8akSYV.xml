@@ -13,11 +13,11 @@
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
     <markdownProperty name="description" category="detail"><![CDATA[Trazabilidad entre las reglas de negocio establecidas en la ERS (REGN-001 a REGN-008) y las clases u operaciones del sistema encargadas de garantizar su cumplimiento.]]></markdownProperty>
     <classListProperty name="row-classes" category="detail">
-      <class>business-rule</class>
-    </classListProperty>
-    <classListProperty name="col-classes" category="detail">
       <class>system-operation</class>
       <class>entity-class</class>
+    </classListProperty>
+    <classListProperty name="col-classes" category="detail">
+      <class>business-rule</class>
     </classListProperty>
     <traceTypeListProperty name="trace-types" category="detail">
       <type>:Proteus-dependency</type>

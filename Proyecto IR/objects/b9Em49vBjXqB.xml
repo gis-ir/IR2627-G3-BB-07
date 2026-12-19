@@ -18,7 +18,12 @@ Esta operación del sistema da de alta un nuevo modelo de cuota de carácter ext
 ]]></markdownProperty>
     <markdownProperty name="precondition" category="pre-post"><![CDATA[El concepto no debe estar vacío, importeTotal debe ser estrictamente mayor que 0.00 y fechaVigencia debe ser una fecha válida.]]></markdownProperty>
     <markdownProperty name="postcondition" category="pre-post"><![CDATA[Se registra en el sistema una nueva instancia de ModeloCuota con tipo = Extraordinaria, periodicidad = Puntual, activa = true, fechaInicioVigencia = fechaVigencia y el importe configurado para su reparto (REGN-005), devolviendo el codigoCuota generado (string).]]></markdownProperty>
-    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency"/>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
+      <trace target="DS39rbmUdZct" traceType=":Proteus-dependency"/>
+      <trace target="YZkJDT3L8ZKi" traceType=":Proteus-dependency"/>
+      <trace target="PDAXhx8NCx4x" traceType=":Proteus-dependency"/>
+      <trace target="jtuPM5fzUvmB" traceType=":Proteus-dependency"/>
+    </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children>

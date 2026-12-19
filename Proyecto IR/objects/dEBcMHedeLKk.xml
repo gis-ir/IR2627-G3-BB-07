@@ -15,7 +15,10 @@
     <markdownProperty name="description" category="detail"><![CDATA[Esta operación del sistema consulta la ficha financiera completa de un propietario, detallando sus parcelas en propiedad vigente y los cargos pendientes de pago ordenados por prioridad de amortización.]]></markdownProperty>
     <markdownProperty name="precondition" category="pre-post"><![CDATA[Debe existir en el sistema un Propietario identificado por el dni proporcionado.]]></markdownProperty>
     <markdownProperty name="postcondition" category="pre-post"><![CDATA[Devuelve un objeto de transferencia (DetalleDeudaDTO) con la lista de vinculadas mediante parcelas titularidad vigente, los cargos en estado Pendiente o PagadoParcialmente ordenados cronológicamente por fechaDevengo ascendente (REGN-006) y el importe de deudaTotalPendiente. El estado del sistema no se modifica.]]></markdownProperty>
-    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency"/>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
+      <trace target="zdK4HX4sN9uy" traceType=":Proteus-dependency"/>
+      <trace target="X7k2jrNpMLtE" traceType=":Proteus-dependency"/>
+    </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children>

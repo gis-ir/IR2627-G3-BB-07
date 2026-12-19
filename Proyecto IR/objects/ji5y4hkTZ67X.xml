@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="ji5y4hkTZ67X" classes="specific-data" acceptedChildren=":Proteus-none" acceptedParents="information-requirement">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[datos específicos]]></stringProperty>
+    <markdownProperty name="description" category="general"><![CDATA[- Código de Gasto: Cadena de texto, Obligatorio, Único.
+
+- Fecha de realización: Fecha, Obligatorio.
+
+- Importe: Numérico decimal, Obligatorio. Debe ser mayor que cero.
+
+- Concepto: Cadena de texto, Obligatorio. Describe el motivo o finalidad del gasto.
+
+- Tipo de gasto: Enumerado (Mantenimiento eléctrico, Reparación de caminos, Plan de autoprotección, Alquiler de salones, Recogida de basuras, Comunicación y material de oficina), Obligatorio.
+
+- Estado: Enumerado (Vigente, Anulado), Obligatorio.
+
+- Código de Cuenta de Tesorería: Cadena de texto, Obligatorio. Identifica la cuenta de la que procede el dinero utilizado para realizar el gasto.]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

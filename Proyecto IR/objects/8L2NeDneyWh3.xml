@@ -18,7 +18,11 @@ Esta operación del sistema establece o actualiza el reparto de titularidad vige
 ]]></markdownProperty>
     <markdownProperty name="precondition" category="pre-post"><![CDATA[Debe existir una Parcela con codigoParcela, todos los DNI incluidos en titulares deben corresponder a instancias existentes de Propietario, cada porcentaje individual debe ser mayor que 0.00 y la suma total de porcentajes debe ser exactamente igual a 100.00 (REGN-001).]]></markdownProperty>
     <markdownProperty name="postcondition" category="pre-post"><![CDATA[Se cierran (fechaFin = fechaActual) las titularidades vigentes anteriores de la parcela y se crean nuevas instancias activas de Titularidad (fechaFin = null) para cada pareja propietario-porcentaje recibida, devolviendo true tras confirmar la operación.]]></markdownProperty>
-    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency"/>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
+      <trace target="4CExRfjmZnKW" traceType=":Proteus-dependency"/>
+      <trace target="wV92y5EryTXr" traceType=":Proteus-dependency"/>
+      <trace target="jtuPM5fzUvmB" traceType=":Proteus-dependency"/>
+    </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children>

@@ -14,7 +14,12 @@
     <booleanProperty name="is-abstract" category="detail" tooltip="is-abstract">false</booleanProperty>
     <traceProperty name="superclass" category="detail" acceptedTargets="entity-class" traceType=":Proteus-dependency" maxTargetsNumber="1"/>
     <markdownProperty name="description" category="detail"><![CDATA[Registra cada ingreso económico real efectuado por un vecino para saldar sus deudas.]]></markdownProperty>
-    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency"/>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
+      <trace target="kEyuneKPGrqm" traceType=":Proteus-dependency"/>
+      <trace target="am4Hna2BkYpA" traceType=":Proteus-dependency"/>
+      <trace target="ctA8iELXSeD9" traceType=":Proteus-dependency"/>
+      <trace target="X7k2jrNpMLtE" traceType=":Proteus-dependency"/>
+    </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children>
