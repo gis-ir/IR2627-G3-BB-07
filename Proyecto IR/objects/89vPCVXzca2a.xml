@@ -15,7 +15,7 @@
     <traceProperty name="superclass" category="detail" acceptedTargets="entity-class" traceType=":Proteus-dependency" maxTargetsNumber="1">
       <trace target="i8cUZnhhskb8" traceType=":Proteus-dependency"/>
     </traceProperty>
-    <markdownProperty name="description" category="detail"><![CDATA[Clase que representa al titular de una o varias parcelas rústicas.]]></markdownProperty>
+    <markdownProperty name="description" category="detail"><![CDATA[Representa a una persona titular de una o varias parcelas rústicas de la urbanización. La condición de socio es independiente de la titularidad de parcelas y de la obligación de pago. Contempla el perfil especial de Propietario Anónimo cuando se desconoce la identidad del titular real.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency"/>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
