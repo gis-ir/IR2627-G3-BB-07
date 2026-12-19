@@ -16,7 +16,14 @@ generarCargosMasivos]]></stringProperty>
     <markdownProperty name="description" category="detail"><![CDATA[Esta operación del sistema calcula y emite de forma masiva los cargos individuales correspondientes a un periodo mensual para todas las activas y sus respectivos propietarios según su porcentaje de parcelas titularidad.]]></markdownProperty>
     <markdownProperty name="precondition" category="pre-post"><![CDATA[Debe existir un ModeloCuota identificado por codigoCuota con activa = true, el parámetro mes debe estar comprendido entre 1 y 12, año debe ser válido (>= 2026) y no deben haberse generado previamente cargos masivos para ese mismo modelo y periodo.]]></markdownProperty>
     <markdownProperty name="postcondition" category="pre-post"><![CDATA[Por cada Parcela en estado Activa, se calcula su importe según la regla REGN-004 (o la modalidad del modelo) y se crea un nuevo objeto Cargo en estado Pendiente por cada Titularidad vigente (fechaFin = null), prorrateado según porcentajePropiedad. Se envían las notificaciones por correo (RQG-003) y se devuelve el número total de cargos generados (Integer).]]></markdownProperty>
-    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency"/>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
+      <trace target="TfNxU8y5R7wC" traceType=":Proteus-dependency"/>
+      <trace target="EJD4evyzhWdR" traceType=":Proteus-dependency"/>
+      <trace target="sPirhK29ssn2" traceType=":Proteus-dependency"/>
+      <trace target="YZkJDT3L8ZKi" traceType=":Proteus-dependency"/>
+      <trace target="PDAXhx8NCx4x" traceType=":Proteus-dependency"/>
+      <trace target="jtuPM5fzUvmB" traceType=":Proteus-dependency"/>
+    </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children>

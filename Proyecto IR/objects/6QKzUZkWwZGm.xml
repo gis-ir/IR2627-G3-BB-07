@@ -16,7 +16,12 @@ registrarCobroYDistribucion]]></stringProperty>
     <markdownProperty name="description" category="detail"><![CDATA[Esta operación del sistema registra una entrada efectiva de dinero en tesorería realizada por un propietario y distribuye automáticamente su importe para amortizar sus cargos pendientes según el orden de prioridad establecido.]]></markdownProperty>
     <markdownProperty name="precondition" category="pre-post"><![CDATA[Debe existir un Propietario con el dni indicado, existir una CuentaTesoreria con el identificador idCuenta y cumplirse que importe > 0.00.]]></markdownProperty>
     <markdownProperty name="postcondition" category="pre-post"><![CDATA[Se crea un nuevo objeto Cobro inalterable (REGN-007), se incrementa el saldoActual de la CuentaTesoreria en la cuantía de importe, se generan los registros AplicacionCobro amortizando primero los cargos ordinarios más antiguos y después los extraordinarios (REGN-006), actualizando el importePendiente y el estado (PagadoParcialmente o PagadoTotalmente) de cada Cargo afectado. Si sobra remanente, se anota como saldo a favor y se devuelve un ResumenCobroDTO.]]></markdownProperty>
-    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency"/>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
+      <trace target="zdK4HX4sN9uy" traceType=":Proteus-dependency"/>
+      <trace target="X7k2jrNpMLtE" traceType=":Proteus-dependency"/>
+      <trace target="PDAXhx8NCx4x" traceType=":Proteus-dependency"/>
+      <trace target="jtuPM5fzUvmB" traceType=":Proteus-dependency"/>
+    </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children>

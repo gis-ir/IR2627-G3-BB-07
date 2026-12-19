@@ -15,7 +15,12 @@
     <markdownProperty name="description" category="detail"><![CDATA[Esta operación del sistema realiza una búsqueda filtrada en el padrón de vecinos registrados a partir de un texto de consulta sobre su apellidos.]]></markdownProperty>
     <markdownProperty name="precondition" category="pre-post"><![CDATA[El parámetro criterio no debe ser nulo ni una cadena vacía.]]></markdownProperty>
     <markdownProperty name="postcondition" category="pre-post"><![CDATA[Devuelve el conjunto (Set) de DNI/NIF, nombre o propietarios registrados en el sistema cuyo dni, nombre o apellidos contengan la subcadena indicada en criterio. El estado del sistema no se modifica.]]></markdownProperty>
-    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency"/>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
+      <trace target="zdK4HX4sN9uy" traceType=":Proteus-dependency"/>
+      <trace target="4CExRfjmZnKW" traceType=":Proteus-dependency"/>
+      <trace target="rWdVeybmk9dx" traceType=":Proteus-dependency"/>
+      <trace target="LDcYBPLpcTKV" traceType=":Proteus-dependency"/>
+    </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children>

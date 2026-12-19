@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<object id="GanLoBimkNdJ" classes="specific-data" acceptedChildren=":Proteus-none" acceptedParents="information-requirement">
+  <properties>
+    <stringProperty name=":Proteus-name" category="general"><![CDATA[datos específicos]]></stringProperty>
+    <markdownProperty name="description" category="general"><![CDATA[- Código de Movimiento: Cadena de texto, Obligatorio, Único.
+
+- Fecha del movimiento: Fecha, Obligatorio.
+Importe: Numérico decimal, Obligatorio. Debe ser mayor que cero.
+
+- Tipo de movimiento: Enumerado (Entrada, Salida), Obligatorio. Identifica si el movimiento incrementa o disminuye el saldo de la cuenta.
+
+- Concepto: Cadena de texto, Obligatorio. Describe el motivo del movimiento.
+
+- Código de Cuenta de Tesorería: Cadena de texto, Obligatorio. Identifica la cuenta en la que se registra el movimiento.
+
+- Código de operación de origen: Cadena de texto, Obligatorio. Identifica el cobro o gasto que ha generado el movimiento.]]></markdownProperty>
+    <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
+  </properties>
+  <children/>
+</object>

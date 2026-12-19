@@ -13,10 +13,10 @@
     <traceProperty name="sources" category="general" acceptedTargets="stakeholder" traceType=":Proteus-information-source"/>
     <markdownProperty name="description" category="detail"><![CDATA[Descripción de la matriz de trazabilidadCorrespondencia entre los casos de uso del sistema recogidos en la ERS (CU-001 a CU-006) y las operaciones de la interfaz de servicios del sistema (OPSIS-001 a OPSIS-009).]]></markdownProperty>
     <classListProperty name="row-classes" category="detail">
-      <class>use-case</class>
+      <class>system-operation</class>
     </classListProperty>
     <classListProperty name="col-classes" category="detail">
-      <class>system-operation</class>
+      <class>use-case</class>
     </classListProperty>
     <traceTypeListProperty name="trace-types" category="detail">
       <type>:Proteus-dependency</type>

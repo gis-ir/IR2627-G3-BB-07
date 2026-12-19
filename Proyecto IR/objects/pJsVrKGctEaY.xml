@@ -24,7 +24,9 @@ El usuario debe haber iniciado sesión en el sistema con perfil autorizado (Teso
 
 Devuelve la colección (Set<ModeloCuota>) de todos los objetos ModeloCuota cuyo atributo activa sea true y cuya fecha actual esté comprendida entre fechaInicioVigencia y fechaFinVigencia (o fechaFinVigencia sea nula). El estado del sistema no se modifica.
 ]]></markdownProperty>
-    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency"/>
+    <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object business-requirement software-requirement model-element" traceType=":Proteus-dependency">
+      <trace target="TfNxU8y5R7wC" traceType=":Proteus-dependency"/>
+    </traceProperty>
     <markdownProperty name="comments" category="comments"><![CDATA[]]></markdownProperty>
   </properties>
   <children>

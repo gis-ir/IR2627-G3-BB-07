@@ -16,7 +16,7 @@
 
 - Es asociado: Booleano, Obligatorio (Por defecto: Falso). Indica si está registrado como socio de pleno derecho.
 
-- Fecha alta de socio: Información del comienzo de la titularidad.
+- Fecha alta de socio: Fecha, Inicio del periodo de pertenencia a la asociación.
 
 - Fecha baja de socio: Fecha, Opcional en caso de que la titularidad haya vencido.
 
